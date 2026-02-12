@@ -1,0 +1,2 @@
+# Built-in senders require provider injection and are registered manually.
+# Third-party senders with no-arg constructors can be listed here for auto-discovery.
